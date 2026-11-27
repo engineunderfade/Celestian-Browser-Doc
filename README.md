@@ -169,4 +169,4 @@ O instalador será gerado na pasta `dist/`.
 
 ## Desenvolvedor
 
-Projeto desenvolvido por **Spacex**.
+Projeto desenvolvido por **UNDERFADE**.
